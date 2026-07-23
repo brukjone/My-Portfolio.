@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B2kProEdit 🟢 Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="image.png">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ===================================================================
+         Google Consent Mode (v2) — REQUIRED before any AdSense/Analytics tag.
+         Default state = everything DENIED until the visitor clicks "Accept"
+         on the cookie banner. This must load before gtag.js / adsbygoogle.js.
+         =================================================================== -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied',
+            'wait_for_update': 500
+        });
+    </script>
+
+    <!-- TODO once your AdSense account is approved:
+         1) Replace ca-pub-XXXXXXXXXXXXXXXX below with your real publisher ID.
+         2) Uncomment the two tags.
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body>
+    <canvas id="scroll-bg-canvas"></canvas>
+    <div id="scroll-bg-overlay"></div>
+
+    <!-- Custom red-dot cursor + custom right-click menu -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+
+    <ul class="custom-context-menu" id="custom-context-menu">
+        <li data-target="#home"><span>🏠</span> Home</li>
+        <li data-target="#about"><span>👤</span> About</li>
+        <li data-target="#work"><span>💼</span> Work</li>
+        <li data-target="#projects"><span>🚀</span> Projects</li>
+        <li data-target="#contact"><span>✉️</span> Contact</li>
+        <li data-target="#plans" data-modal="subscribe"><span>🔔</span> Subscribe</li>
+    </ul>
+
+    <div class="main-wrapper">    
+        <header>
+            <nav class="navbar">
+                <div class="logo">B2kProEdit</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" id="nav-subscribe-btn">Subscribe</a></li>
+                </ul>
+                <button type="button" class="nav-coffee-btn" id="nav-coffee-btn" aria-label="Buy me a coffee">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 9H17C18.1 9 19 9.9 19 11V12C19 13.1 18.1 14 17 14H16.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                        <path d="M4 9V16C4 18.2 5.8 20 8 20H12C14.2 20 16 18.2 16 16V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M8 3.5C8 4.5 7 4.5 7 5.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                        <path d="M11 3.5C11 4.5 10 4.5 10 5.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </nav>
+        </header>
+
+        <!-- Home (Hero) Section with Long Glass Cards -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <!-- Left Card: Interactive Cursor Tracking Container -->
+                <div class="hero-glass-card left-hero-card" id="card-trigger">
+                    <!-- The 3D Text split with Red and White colors -->
+                    <div class="landscape-3d-name" id="track-text">
+                        <span class="red-text">B2kPro</span><span class="white-text">Edit</span>
+                    </div>
+                </div>
+
+                <!-- Empty Center Space for Aesthetic Balance -->
+                <div class="hero-center-empty"></div>
+
+                <!-- Right Card: Professional Services & Development -->
+                <div class="hero-glass-card">
+                    <div class="card-content">
+                        <span class="card-tag">PROFESSIONAL EXPERTISE</span>
+                        <h2>B2kProEdit Services</h2>
+                        <ul class="services-list">
+                             <li><span>🌐</span> Full-Stack UI/UX Web Development</li>
+                             <li><span>💻</span> Desktop Automation &amp; Scripting</li>
+                             <li><span>👁️</span> Computer Vision &amp; Gesture Tracking</li>
+                             <li><span>📊</span> Real-Time Network &amp; Data Visualization</li>
+                             <li><span>🛠️</span> Custom Core Python Application Architecture</li>
+                        </ul>
+                        <a href="#contact" class="hero-btn">Let's Work Together</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <!-- Sleek Realistic Glass Panel -->
+            <div class="about-bg-card">
+                <div class="section-title">
+                    <h2>About Me</h2>
+                    <p>The person behind the pixels and the timeline</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-portrait">
+                        <img src="ab.png" alt="Julian Echo">
+                    </div>
+                    <div class="about-text">
+                        <p>I’m Bruk Yohannes, the developer behind <strong style="color:#e6ccb2;">B2kProEdit</strong> 💻. My coding journey started when I was just 12 years old, and now, at 18, I combine years of technical passion with creative logic to build full-stack web experiences 🌐.</p>
+<p>For me, programming isn't just about stacking lines of code; it’s an art form defined by pacing and rhythm ⚡. Just like a perfectly timed cut in video editing, a layout that breathes at the exact pixel requires absolute precision 🎯.</p>
+<p>I specialize in turning complex problems into clean, efficient architecture, bringing an obsession with detail to every backend system and frontend design. By blending technology with creative vision, I build digital experiences that truly flow ✨.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">6+</span>
+                                <span class="stat-label">Years Crafting</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">120+</span>
+                                <span class="stat-label">Projects Delivered</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">42+</span>
+                                <span class="stat-label">Happy Clients</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Feature: Selected Work / Portfolio Showcase -->
+        <div class="glass-spacer-box" id="work">
+            <div class="section-title">
+                <h2>Selected Work</h2>
+                <p>A quick look at the crafts I mix together</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">🎬</span>
+                    <h3>Advanced Desktop Automation</h3>
+                    <p>Custom background automation scripts, vision-based tracking systems, and workspace tools built to maximize workflow efficiency.
+Desktop Automation</p>
+                    <span class="portfolio-tag">Desktop Automation</span>
+                </div>
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">🌐</span>
+                    <h3>Glassmorphic Web Builds</h3>
+                    <p>Responsive, animated portfolio and product sites with a distinct visual identity.</p>
+                    <span class="portfolio-tag">Web Development</span>
+                </div>
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">🐍</span>
+                    <h3>Python Application Development</h3>
+                    <p>Story structures and scripts that turn raw footage into something worth watching.</p>
+                    <span class="portfolio-tag">Software Engineering</span>
+                </div>
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">🤖</span>
+                    <h3>Computer Vision & Logic</h3>
+                    <p>Integrating hand-tracking, gesture controls, and smart interface logic into interactive desktop applications..</p>
+                    <span class="portfolio-tag">AI & Automation</span>
+                </div>
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">📊</span>
+                    <h3>Data Processing & Calculations</h3>
+                    <p>Building automated workflows that accurately parse, process, and mathematically verify data streams across local files.</p>
+                    <span class="portfolio-tag">Data Automation</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- New Feature: Projects Showcase -->
+        <div class="glass-spacer-box" id="projects">
+            <div class="section-title">
+                <h2>Recent Projects</h2>
+                <p>A few builds fresh out of the lab</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">🐍</span>
+                    <h3>Python OpenCV Vision Tool</h3>
+                    <p>Real-time computer vision pipeline for object detection and motion tracking, built with Python and OpenCV.</p>
+                    <span class="portfolio-tag">Python / OpenCV</span>
+                </div>
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">⚡</span>
+                    <h3> Computer Vision Hand Tracker</h3>
+                    <p>
+A real-time hand-tracking framework built with Python, OpenCV, and MediaPipe. It detects hand landmarks and tracks coordinates instantly, turning physical hand gestures into smart system inputs to control your desktop interface without a mouse.</p>
+                    <span class="portfolio-tag">Python </span>
+                </div>
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">🤖</span>
+                    <h3>B2kProAI Agent</h3>
+                    <p>A custom AI assistant that automates editing workflows, content drafting, and repetitive production tasks.</p>
+                    <span class="portfolio-tag">AI / Automation</span>
+                </div>
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">📊</span>
+                    <h3>Data Visualization Dashboard</h3>
+                    <p>An interactive dashboard that turns raw datasets into clear, real-time charts and insights.</p>
+                    <span class="portfolio-tag">Python / Data</span>
+                </div>
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">🔢</span>
+                    <h3>Word-to-Binary Converter</h3>
+                    <p>A clean Python script designed to instantly translate text strings into accurate 8-bit binary code streams. Built to automate data translation tasks, it parses character inputs and converts them into structured binary arrays efficiently behind the scenes.</p>
+                    <span class="portfolio-tag">Data Automation</span>
+                </div>
+                <div class="portfolio-card">
+                    <span class="portfolio-icon">➕</span>
+                    <h3>More on the Way</h3>
+                    <p>New tools and experiments are always in progress — check back soon for fresh builds.</p>
+                    <span class="portfolio-tag">Coming Soon</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-title">
+                <h2>Let's Collaborate</h2>
+                <p>Drop a message to bring your specific project architecture to life</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Profile Card: photo, role, direct details, social links -->
+                <div class="contact-profile-card">
+                    <div class="profile-pic-ring">
+                        <div class="profile-pic">B2PE</div>
+                        <span class="profile-status"></span>
+                    </div>
+                    <h3 class="profile-name">B2kProEdit</h3>
+                    <p class="profile-role">Cyber Security &amp; Web Developer</p>
+                    <p class="profile-loc"><span>📍</span> Available for remote projects</p>
+
+                    <div class="profile-divider"></div>
+
+                    <ul class="social-links">
+                        <li>
+                            <a href="https://www.instagram.com/b2kproedit/" aria-label="Instagram" class="social-icon-link">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+                                <span>Instagram</span>
+                            </a>
+                        </li>
+                        <li>
+                          <a href="https://github.com/brukjone" aria-label="GitHub" class="social-icon-link">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.008.069-.008 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z" fill="currentColor"/>
+    </svg>
+    <span>GitHub</span>
+</a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/b2kpro-edit-65551b338/" aria-label="LinkedIn" class="social-icon-link">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.6"/><circle cx="7.2" cy="7.5" r="1.2" fill="currentColor"/><path d="M7.2 11V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M11.5 17V13.2C11.5 11.8 12.3 11 13.5 11C14.7 11 15.5 11.8 15.5 13.2V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M11.5 11V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                                <span>LinkedIn</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://x.com/B2kProEdit" aria-label="X / Twitter" class="social-icon-link">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                                <span>X</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="organic-formcontact" id="contact-form">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <input type="tel" name="phone" placeholder="Your Phone Number (optional)">
+                    <textarea name="vision" rows="5" placeholder="Tell me about your vision..." required></textarea>
+                    <button type="submit" class="btn-submit" id="contact-submit-btn">Send Message</button>
+                    <p class="form-status-msg" id="contact-form-status"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Subscription Plans Section -->
+        <section id="plans" class="plans-section">
+            <div class="section-title">
+                <h2>Choose Your Plan</h2>
+                <p>Flexible support tiers, from a quick fix to unlimited production</p>
+                <p></p>
+            </div>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <span class="plan-tag">BASIC</span>
+                    <div class="plan-price">$5<span>/mo</span></div>
+                    <ul class="plan-features">
+                        <li>✔ 1 Revision Round</li>
+                        <li>✔ Email Support</li>
+                        <li>✔ Basic Projects</li>
+                    </ul>
+                    <button type="button" class="btn-plan" data-plan="Basic">Choose Plan</button>
+                </div>
+                <div class="plan-card featured">
+                    <span class="plan-badge">Most Popular</span>
+                    <span class="plan-tag">PRO</span>
+                    <div class="plan-price">$25<span>/mo</span></div>
+                    <ul class="plan-features">
+                        <li>✔ Unlimited Revisions</li>
+                        <li>✔ Priority Support</li>
+                        <li>✔ Cyber + Web Development</li>
+                        <li>✔ Monthly Strategy Call</li>
+                    </ul>
+                    <button type="button" class="btn-plan" data-plan="Pro">Choose Plan</button>
+                </div>
+                <div class="plan-card">
+                    <span class="plan-tag">UNLIMITED</span>
+                    <div class="plan-price">$50<span>/mo</span></div>
+                    <ul class="plan-features">
+                        <li>✔ Unlimited Everything</li>
+                        <li>✔ Dedicated Support Line</li>
+                        <li>✔ Full Production Pipeline</li>
+                        <li>✔ Custom AI Agent Integrations</li>
+                    </ul>
+                    <button type="button" class="btn-plan" data-plan="Unlimited">Choose Plan</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Minimal Footer -->
+        <footer class="minimal-footer">
+            <p>&copy; 2026 B2kProEdit. All rights reserved.</p>
+            <p class="footer-links"><a href="privacy.html">Privacy Policy</a></p>
+        </footer>
+    </div>
+
+    <!-- Subscribe Modal -->
+    <div class="modal-overlay" id="subscribe-modal">
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close-modal>&times;</button>
+            <span class="modal-icon">✉️</span>
+            <h3>Stay Updated</h3>
+            <p>Subscribe to receive workflow tips, digital layout insights, and production updates.</p>
+            <form class="organic-formsub" id="subscribe-form">
+                <input type="email" id="subscribe-email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn-sub">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Payment Methods Modal (used by Coffee icon and Choose Plan buttons) -->
+    <div class="modal-overlay" id="payment-modal">
+        <div class="modal-box payment-modal-box">
+            <button type="button" class="modal-close" data-close-modal>&times;</button>
+            <span class="modal-icon" id="payment-modal-icon">💳</span>
+            <h3 id="payment-modal-title">Choose a Payment Method</h3>
+            <p id="payment-modal-subtitle">Pick whichever option works best for you.</p>
+
+            <!-- Step 1: Payment Method List -->
+            <div class="payment-methods" id="payment-methods-list">
+                <button type="button" class="payment-method-btn" data-method="paypal">
+                    <span class="payment-method-icon">🅿️</span>
+                    <span class="payment-method-name">PayPal</span>
+                </button>
+                <button type="button" class="payment-method-btn" data-method="cbe">
+                    <span class="payment-method-icon">🏦</span>
+                    <span class="payment-method-name">Commercial Bank of Ethiopia</span>
+                </button>
+                <button type="button" class="payment-method-btn" data-method="telebirr">
+                    <span class="payment-method-icon">📱</span>
+                    <span class="payment-method-name">TeleBirr</span>
+                </button>
+            </div>
+
+            <!-- Step 2: Selected Method Details -->
+                <!-- Step 2: Selected Method Details -->
+            <div class="payment-detail" id="payment-detail" hidden>
+                <button type="button" class="payment-back" id="payment-back">&larr; Back to methods</button>
+                <div id="payment-detail-content"></div>
+                <a href="https://t.me/b2kproedit" target="_blank" rel="noopener noreferrer" class="btn-verify-payment">
+                    ✅ Verify Payment on Telegram
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- Cookie Consent Banner -->
+    <div class="cookie-consent-banner" id="cookie-consent-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
+        <div class="cookie-consent-content">
+            <span class="cookie-consent-icon">🍪</span>
+            <div class="cookie-consent-text">
+                <h4>Cookie Notice</h4>
+                <p>This site uses cookies, including from Google AdSense and its advertising partners, to serve personalized ads and analyze traffic. By clicking "Accept", you consent to this use. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
+            </div>
+            <div class="cookie-consent-actions">
+                <button type="button" class="cookie-btn cookie-btn-decline" id="cookie-decline-btn">Decline</button>
+                <button type="button" class="cookie-btn cookie-btn-accept" id="cookie-accept-btn">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Production JavaScript Reference -->
+    <script src="script.js"></script>
+</body>
+</html>
